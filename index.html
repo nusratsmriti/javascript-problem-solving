@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  </link>
+  <style>
+    .bebas-neue {
+      font-family: "Bebas Neue", sans-serif;
+    }
+
+    .no-spin::-webkit-outer-spin-button,
+    .no-spin::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    .no-spin[type=number] {
+      -moz-appearance: textfield;
+    }
+  </style>
+  <title>JavaScript Core Concepts</title>
+</head>
+
+<body>
+
+  <section class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 p-4 justify-items-center lg:m-12">
+    <!-- odd or even section -->
+    <div id="oddEvenCheakerSection" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Odd or Even Number
+            Checker</h2>
+          <h2 id="oddEvenOutput" class="text-center text-lg font-semibold"></h2>
+
+          <input id="oddEvenNumberInputField" type="number" placeholder="Enter Your Number"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="checkBtn"
+              disabled>Check</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grade Category Checker  -->
+    <div id="gradeCategoryChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Grade Category Checker</h2>
+          <h2 id="gradeCategoryCheckerOutput" class="text-center text-lg font-semibold"></h2>
+
+          <input id="gradeCategoryCheckerInputField" type="number" placeholder="Enter Your Number"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="gradeCategoryCheckerBtn"
+              disabled>Check</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Day Checker  -->
+    <div id="ayChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Day Cheker</h2>
+          <h2 id="dayCheckerOutput" class="text-center text-lg font-semibold"></h2>
+
+          <input id="dayCheckerInputField" type="number" placeholder="Enter Your Number"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="dayCheckerBtn"
+              disabled>Check</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Number Comparison Checker -->
+    <div id="numberChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">
+            Compare Two Numbers
+          </h2>
+          <h2 id="numberCheckerOutput" class="text-center text-lg font-semibold"></h2>
+    
+          <div class=" flex gap-2">
+            <input id="firstNumberInput" type="number" placeholder="Enter First Number"
+              class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-2" />
+            
+            <input id="secondNumberInput" type="number" placeholder="Enter Second Number"
+              class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-2" />
+          </div>
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="compareBtn" disabled>
+              Compare
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Positive / Negative / Zero Checker -->
+    <div id="posNegZeroChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">
+            Positive / Negative / Zero Checker
+          </h2>
+          <h2 id="posNegZeroOutput" class="text-center text-lg font-semibold"></h2>
+    
+          <input id="posNegZeroInput" type="number" placeholder="Enter a Number"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="posNegZeroBtn" disabled>
+              Check
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Voting Eligibility Checker -->
+    <div id="votingChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">
+            Voting Eligibility Checker
+          </h2>
+          <h2 id="votingCheckerOutput" class="text-center text-lg font-semibold"></h2>
+    
+          <input id="votingCheckerInput" type="number" placeholder="Enter Your Age"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="votingCheckerBtn" disabled>
+              Check
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Divisible by 2 and 3 Checker -->
+    <div id="divisibleChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Divisible by 2 and 3 Checker</h2>
+          <h2 id="divisibleOutput" class="text-center font-semibold"></h2>
+    
+          <input id="divisibleInput" type="number" placeholder="Enter a Number"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="divisibleBtn" disabled>
+              Check
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Celsius to Fahrenheit -->
+    <div id="cToFChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Celsius to Fahrenheit Converter</h2>
+          <h2 id="cToFOutput" class="text-center font-semibold"></h2>
+    
+          <input id="cToFInput" type="number" placeholder="Enter Celsius"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="cToFBtn" disabled>
+              Convert
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Leap Year Checker -->
+    <div id="leapYearChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Leap Year Checker</h2>
+          <h2 id="leapYearOutput" class="text-center font-semibold"></h2>
+    
+          <input id="leapYearInput" type="number" placeholder="Enter Year"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="leapYearBtn" disabled>
+              Check
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Largest of Three Numbers -->
+    <div id="largestThreeChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Largest of Three Numbers</h2>
+          <h2 id="largestThreeOutput" class="text-center font-semibold"></h2>
+    
+          <div class="flex gap-2">
+            <input id="num1Input" type="number" placeholder="1st Number"
+              class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-1" />
+            <input id="num2Input" type="number" placeholder="2nd Number"
+              class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-1" />
+            <input id="num3Input" type="number" placeholder="3rd Number"
+              class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+          </div>
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="largestThreeBtn" disabled>
+              Check
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    git add . 
+    git commit -m "javascript problem solving"
+    git branch -M main
+    git remote add origin https://github.com/nusratsmriti/javascript-problem-solving.git
+    git push -u origin main
+
+
+    <!-- Smallest of Four Numbers -->
+    <div id="smallestFourChecker" class="w-full max-w-sm sm:max-w-sm md:max-w-md lg:max-w-lg">
+      <div class="card bg-gray-100 shadow-lg rounded-xl w-full">
+        <div class="card-body space-y-4">
+          <h2 class="card-title text-center font-bold">Smallest of Four Numbers</h2>
+          <h2 id="smallestFourOutput" class="text-center font-semibold"></h2>
+    
+         <div class="flex gap-1">
+          <input id="n1Input" type="number" placeholder="Num 1"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-1" />
+          <input id="n2Input" type="number" placeholder="Num 2"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-1" />
+          <input id="n3Input" type="number" placeholder="Num 3"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin mb-1" />
+          <input id="n4Input" type="number" placeholder="Num 4"
+            class="input input-bordered w-full bg-gray-200 text-black border border-gray-400 no-spin" />
+         </div>
+    
+          <div class="card-actions justify-center">
+            <button class="btn w-full sm:w-auto bg-gray-200 hover:bg-green-400 transition" id="smallestFourBtn" disabled>
+              Check
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+
+
+  <script src="script/checkOddOrEven.js"></script>
+  <script src="script/gradeCategoryChecker.js"></script>
+  <script src="script/dayCheker.js"></script>
+  <script src="script/towNumberComparison.js"></script>
+  <script src="script/checkPositiveNagativeZero.js"></script>
+  <script src="script/checkAge.js"></script>
+  <script src="script/divisibleByThreeAndTow.js"></script>
+  <script src="script/CelsiusToFahrenheitConverter.js"></script>
+  <script src="script/leapYearCheck.js"></script>
+  <script src="script/smallest.js"></script>
+  <script src="script/largest.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</body>
+
+</html>
